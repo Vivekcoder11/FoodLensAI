@@ -1,0 +1,41 @@
+id,name,kcal,protein_g,carbs_g,fat_g,serving_g,source
+chapati,Chapati,297,9,46,8,40,Illustrative typical recipe
+rice,Cooked white rice,130,2.7,28.2,0.3,150,Illustrative typical recipe
+fried_rice,Fried rice,168,4,25,6,180,Illustrative typical recipe
+dal,Dal,116,7,18,2,150,Illustrative typical recipe
+paneer_curry,Paneer curry,185,8,9,13,150,Illustrative typical recipe
+salad,Salad,35,1.5,6,0.7,100,Illustrative typical recipe
+banana,Banana,89,1.1,22.8,0.3,118,Illustrative typical recipe
+apple,Apple,52,0.3,14,0.2,150,Illustrative typical recipe
+orange,Orange,47,0.9,11.8,0.1,130,Illustrative typical recipe
+broccoli,Broccoli,35,2.4,7.2,0.4,100,Illustrative typical recipe
+carrot,Carrot,41,0.9,9.6,0.2,100,Illustrative typical recipe
+tomato,Tomato,18,0.9,3.9,0.2,100,Illustrative typical recipe
+boiled_egg,Boiled egg,155,12.6,1.1,10.6,50,Illustrative typical recipe
+grilled_chicken,Grilled chicken,165,31,0,3.6,120,Illustrative typical recipe
+chicken_curry,Chicken curry,160,13,7,9,180,Illustrative typical recipe
+pizza,Pizza,266,11,33,10,120,Illustrative typical recipe
+hamburger,Hamburger,250,13,30,9,160,Illustrative typical recipe
+french_fries,French fries,312,3.4,41,15,100,Illustrative typical recipe
+ice_cream,Ice cream,207,3.5,24,11,85,Illustrative typical recipe
+sushi,Sushi,145,6,24,3,150,Illustrative typical recipe
+samosa,Samosa,262,5,29,14,90,Illustrative typical recipe
+idli,Idli,130,4,26,1,80,Illustrative typical recipe
+dosa,Dosa,168,4,28,5,110,Illustrative typical recipe
+poha,Poha,150,3,26,4,150,Illustrative typical recipe
+biryani,Biryani,170,7,23,5,220,Illustrative typical recipe
+chole,Chole,164,8,24,4,150,Illustrative typical recipe
+rajma,Rajma,127,8,20,2,150,Illustrative typical recipe
+pasta,Pasta,158,6,31,1,180,Illustrative typical recipe
+spaghetti_bolognese,Spaghetti bolognese,145,7,20,4,200,Illustrative typical recipe
+caesar_salad,Caesar salad,190,6,8,15,150,Illustrative typical recipe
+omelette,Omelette,154,11,1,12,100,Illustrative typical recipe
+pancakes,Pancakes,227,6,28,10,120,Illustrative typical recipe
+waffles,Waffles,291,8,33,14,100,Illustrative typical recipe
+chocolate_cake,Chocolate cake,371,5,53,16,90,Illustrative typical recipe
+cheesecake,Cheesecake,321,5.5,26,23,100,Illustrative typical recipe
+sandwich,Sandwich,240,11,29,9,150,Illustrative typical recipe
+tofu,Tofu,144,17,3,9,100,Illustrative typical recipe
+yogurt,Plain yogurt,61,3.5,4.7,3.3,150,Illustrative typical recipe
+oatmeal,Oatmeal,71,2.5,12,1.5,180,Illustrative typical recipe
+lentil_soup,Lentil soup,75,4,12,1.5,200,Illustrative typical recipe

@@ -1,0 +1,12 @@
+.venv
+.git
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/dist
+models
+food_lens.db
+data/food-101
+data/food-detection
+data/custom
+data/freshness

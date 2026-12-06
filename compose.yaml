@@ -1,0 +1,40 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: foodlens
+      POSTGRES_USER: foodlens
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-foodlens_local_only}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U foodlens"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      args:
+        INSTALL_ML: ${INSTALL_ML:-false}
+    environment:
+      DATABASE_URL: postgresql+psycopg://foodlens:${POSTGRES_PASSWORD:-foodlens_local_only}@db:5432/foodlens
+    volumes:
+      - ./models:/app/models:ro
+      - ./data/nutrition.csv:/app/data/nutrition.csv:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    depends_on:
+      - backend
+    ports:
+      - "127.0.0.1:5173:80"
+volumes:
+  pgdata:

@@ -1,0 +1,11 @@
+# Change path to your absolute dataset folder. Labels must match nutrition IDs.
+path: /absolute/path/to/food-detection
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: chapati
+  1: rice
+  2: dal
+  3: paneer_curry
+  4: salad
